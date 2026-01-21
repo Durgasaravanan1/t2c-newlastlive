@@ -566,8 +566,8 @@ export default function MenuPage() {
        <button
           onClick={() => {
             const link = document.createElement("a");
-            link.href = "/pdf/menucard.pdf"; 
-            link.download = "menucard.pdf";
+            link.href = "/pdf/menucard1.pdf"; 
+            link.download = "menucard1.pdf";
             link.click();
           }}
           className="bg-[#004b00] text-white px-5 py-2 rounded-lg font-medium
