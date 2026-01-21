@@ -4,6 +4,7 @@ import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, Clock, Users, Utensils, FacebookIcon, InstagramIcon } from "lucide-react"
+import { FaWhatsapp } from 'react-icons/fa';
 
 export function Specials() {
   const dailySpecials = [
@@ -51,7 +52,7 @@ export function Specials() {
 
   const offers = [
     {
-      title: "Weekend Buffets",
+      title: "Combo Offers",
       description: "Special affordable prices for unlimited authentic Chennai flavors",
       icon: Utensils,
       highlight: "Friday - Sunday",
@@ -84,7 +85,7 @@ export function Specials() {
   }
 
   return (
-    <section id="specials" className="py-20 bg-muted/30">
+    <section id="specials" className="py-10 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
@@ -94,18 +95,26 @@ export function Specials() {
             Daily Delights &<span className="text-primary block">Special Offers</span>
           </h2>
           <p className="text-xl max-w-3xl mx-auto text-pretty leading-relaxed font-semibold text-primary">
-            {"Exclusive offers and weekend celebrations — follow us to never miss a deal."}
+            {"Exclusive offers and weekend celebrations - follow us to never miss a deal."}
           </p>
           <div className="mt-6">
             <p className="text-sm text-muted-foreground">{"Follow us on social media for exclusive special offers:"}</p>
             <div className="flex justify-center gap-5 mt-3">
-              <a href="#" aria-label="Facebook" className="text-primary hover:text-primary/80 transition-colors">
+              <a href="https://www.facebook.com/share/16vTZtzdr3/?mibextid=wwXIfr" aria-label="Facebook" className="text-primary hover:text-primary/80 transition-colors">
                 <FacebookIcon className="w-7 h-7 md:w-8 md:h-8" />
                 <span className="sr-only">Facebook</span>
               </a>
-              <a href="#" aria-label="Instagram" className="text-primary hover:text-primary/80 transition-colors">
+              <a href="https://www.instagram.com/t2c.eats.sodertalje?igsh=enlkdzF0OGNsZzky&utm_source=qr" aria-label="Instagram" className="text-primary hover:text-primary/80 transition-colors">
                 <InstagramIcon className="w-7 h-7 md:w-8 md:h-8" />
                 <span className="sr-only">Instagram</span>
+              </a>
+              <a
+                href="https://wa.me/46760851116"
+                aria-label="WhatsApp"
+                className="text-primary  hover:text-primary/80 transition-colors"
+              >
+                <FaWhatsapp className="w-7 h-7 md:w-8 md:h-8" />
+                <span className="sr-only">WhatsApp</span>
               </a>
             </div>
           </div>

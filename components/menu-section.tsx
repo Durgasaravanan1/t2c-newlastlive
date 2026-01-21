@@ -16,29 +16,29 @@ const menuItems = {
   veg: [
     {
       name: "Gobi 65",
-      price: "79 SEK",
+      price: "69 SEK",
       description: "Crispy cauliflower fritters tossed with South Indian spices.",
       image: "/gobi-65-cauliflower-fritters.jpg",
       vegetarian: true,
       popular: true,
     },
     {
-      name: "Vadai (4 pcs)",
-      price: "89 SEK",
+      name: "Vadai",
+      price: "69 SEK",
       description: "Crispy South Indian lentil doughnuts with chutney.",
       image: "/medu-vada-with-coconut-chutney.jpg",
       vegetarian: true,
     },
     {
       name: "Veg Samosa (2 pcs)",
-      price: "65 SEK",
+      price: "69 SEK",
       description: "Classic potato-pea samosas served with chutney.",
       image: "/veg-samosa-indian-appetizer.jpg",
       vegetarian: true,
     },
     {
       name: "Onion Pakoda",
-      price: "65 SEK",
+      price: "69 SEK",
       description: "Crispy onion fritters with aromatic spices.",
       image: "/onionpakoda.jpg",
       vegetarian: true,
@@ -106,7 +106,7 @@ export function MenuSection() {
   const [activeCategory, setActiveCategory] = useState("veg")
 
   return (
-    <section id="menu" className="py-20">
+    <section id="menu" className="py-5">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">

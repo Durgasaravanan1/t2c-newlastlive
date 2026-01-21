@@ -92,7 +92,7 @@ export function Hero() {
 
               <p className="text-2xl text-muted-foreground mb-8 text-pretty leading-relaxed font-light">
                 {
-                  "Experience the authentic flavors of Chennai in the heart of Sweden. Where every dish tells a story of tradition, love, and the warmth of Tamil hospitality."
+                  "Experience the authentic flavors of South Indian in the heart of Sweden. Where every dish tells a story of tradition, love, and the warmth of Tamil hospitality."
                 }
               </p>
             </div>

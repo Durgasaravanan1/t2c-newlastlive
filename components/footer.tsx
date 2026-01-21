@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { FacebookIcon, InstagramIcon } from "lucide-react"
+import { FaWhatsapp } from 'react-icons/fa';
 
 export function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -29,7 +30,7 @@ export function Footer() {
             <p className="text-sm opacity-80 leading-relaxed mb-4 max-w-md">{"T2C From the Hearts of South India"}</p>
             <div className="flex space-x-4">
               <a
-                href="#"
+                href="https://www.facebook.com/share/16vTZtzdr3/?mibextid=wwXIfr"
                 aria-label="Facebook"
                 className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
               >
@@ -37,13 +38,22 @@ export function Footer() {
                 <span className="sr-only">Facebook</span>
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/t2c.eats.sodertalje?igsh=enlkdzF0OGNsZzky&utm_source=qr"
                 aria-label="Instagram"
                 className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
               >
                 <InstagramIcon className="w-7 h-7 md:w-8 md:h-8" />
                 <span className="sr-only">Instagram</span>
               </a>
+              <a
+  href="https://wa.me/46760851116"
+  aria-label="WhatsApp"
+  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+>
+  <FaWhatsapp className="w-7 h-7 md:w-8 md:h-8" />
+  <span className="sr-only">WhatsApp</span>
+</a>
+
             </div>
           </div>
 
@@ -127,7 +137,7 @@ export function Footer() {
         <div className="border-t border-primary-foreground/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm opacity-80">© 2025 T2C - The Chennai Cuisine. All rights reserved.</p>
-            <p className="text-sm opacity-80">{"Developed by Wrench Wise Technologies"}</p>
+            <p className="text-sm opacity-80">{"Designed and Developed by WynSync Technologies"}</p>
           </div>
 
           <div className="text-center mt-8 pt-8 border-t border-primary-foreground/20">

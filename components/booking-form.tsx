@@ -51,7 +51,7 @@ export function BookingForm() {
   }
 
   return (
-    <section id="booking-form" className="py-20 bg-gradient-to-br from-primary/5 via-background to-accent/10">
+    <section id="booking-form" className="py-10 bg-gradient-to-br from-primary/5 via-background to-accent/10">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
@@ -220,21 +220,29 @@ export function BookingForm() {
 
         {/* Contact Info */}
         <div className="text-center mt-12">
-          <p className="text-muted-foreground mb-4">Need immediate assistance? Call us directly</p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button variant="outline" className="flex items-center gap-2 bg-transparent">
-              <Phone className="w-4 h-4" />
-              +46 760851116
-            </Button>
-            <div className="text-sm text-muted-foreground">
-              <p>
-                <strong>Opening Hours:</strong>
-              </p>
-              <p>Mon-Thu: 11:00-20:00 | Fri-Sun: 12:00-21:00</p>
-            </div>
-          </div>
-        </div>
-      </div>
+  <p className="text-muted-foreground mb-6">Need immediate assistance? Call us directly</p>
+  
+  {/* Phone Number - Centered on single line */}
+  <div className="flex justify-center mb-6">
+    <Button variant="outline" className="flex items-center gap-2 px-6 py-3 bg-transparent border-primary/30 hover:border-primary">
+      <Phone className="w-5 h-5" />
+      <span className="text-lg font-semibold">+46 760 851 116</span>
+    </Button>
+  </div>
+  
+  {/* Opening Hours - Center aligned with better formatting */}
+  <div className="bg-muted/30 rounded-lg p-4 max-w-md mx-auto">
+    <p className="text-muted-foreground mb-2">
+      <strong className="text-foreground">Opening Hours:</strong>
+    </p>
+    <div className="space-y-1 text-sm">
+      <p className="text-foreground/90">Mon-Thu: 11:00 - 20:00</p>
+      <p className="text-foreground/90">Fri-Sun: 12:00 - 21:00</p>
+    </div>
+  </div>
+</div>
+</div>
     </section>
+
   )
 }

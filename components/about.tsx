@@ -29,19 +29,20 @@ export function About() {
     <section id="about" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
-            Our Story
-          </span>
-          <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-6 text-balance">
-            Feel at Home with
-            <span className="text-primary block">Authentic Chennai Flavors</span>
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty leading-relaxed">
-            {
-              "From the bustling streets of Chennai to the serene landscapes of Sweden, T2C brings you the soul of Tamil cuisine. Every dish is a poem of flavors, every meal a celebration of our rich heritage."
-            }
-          </p>
-        </div>
+  <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
+   A Thanjavur Story, Served in Sweden.
+  </span>
+  <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-6 text-balance">
+    Feel at Home with
+    <span className="text-primary block">South Indian Flavors</span>
+  </h2>
+  <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty leading-relaxed">
+    {
+      "Born from the fertile lands of Tamil Nadu and inspired by the timeless kitchens of Thanjavur, T2C brings you soulful South Indian cuisine. Each dish is slow-cooked with tradition, rich in aroma, and steeped in heritage-evoking the comfort of temple towns, festive feasts, and home-style flavors, now served fresh in Sweden."
+    }
+  </p>
+</div>
+
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
           {features.map((feature, index) => (

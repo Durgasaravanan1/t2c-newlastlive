@@ -44,7 +44,7 @@ export function Contact() {
   ]
 
   return (
-    <section id="contact" className="py-20 bg-muted/30">
+    <section id="contact" className="py-5 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
@@ -110,7 +110,7 @@ export function Contact() {
             </div>
             <div>
               <h4 className="font-semibold text-foreground mb-2">🚌 Public Transport</h4>
-              <p className="text-muted-foreground">Bus stop 2 minutes walk</p>
+              <p className="text-muted-foreground">The bus stop is a short walk away.</p>
             </div>
             <div>
               <h4 className="font-semibold text-foreground mb-2">🚶 Walking</h4>
